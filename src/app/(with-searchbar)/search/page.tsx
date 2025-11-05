@@ -1,9 +1,18 @@
+import ClientComponent from "@/component/client-component";
+
 export default async function Page({
   searchParams,
 }: {
-  SearchParams: Promise<{ q: string }>;
+  searchParams: Promise<{ q: string }>;
 }) {
   //  console.log(props);
   const { q } = await searchParams;
-  return <div>Search 페이지 : {q}</div>;
+  return (
+    <div>
+      Search 페이지 : {q}
+      <ClientComponent>
+        <></>
+      </ClientComponent>
+    </div>
+  );
 }
