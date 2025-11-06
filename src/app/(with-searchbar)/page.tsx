@@ -18,3 +18,4 @@ export default function Home() {
 }
 
 // children 으로 전달된 서버 컴포넌트는 클라이언트 컴포넌트로 변경하지 않는다.
+// nextjs 작동원리 확인
